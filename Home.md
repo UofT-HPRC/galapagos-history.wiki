@@ -20,5 +20,5 @@ Below is an example of two different physical hardware setups we have within Gal
 [[https://github.com/UofT-HPRC/galapagos/blob/master/doc/datacenter.png|alt=datacenter]]
 
 
-This highlights that that we can put our layers of abstraction on different Physical Hardware.
-
+This highlights that that we can put our layers of abstraction on different Physical Hardware. 
+[More details on the physical hardware can be found here.](https://github.com/UofT-HPRC/galapagos/wiki/Physical-Hardware-Within-Galapagos)
