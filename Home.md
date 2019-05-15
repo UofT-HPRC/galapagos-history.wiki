@@ -6,8 +6,19 @@ We provide abstractions through several layers of a hardware stack.
 
 The stack can be seen below:
 
-[[https://github.com/UofT-HPRC/galapagos/blob/master/doc/stack.png|alt=octocat]]
+[[https://github.com/UofT-HPRC/galapagos/blob/master/doc/stack.png|alt=stack]]
 
 Similar to the OSDI networking stack each layer of abstraction provides APIs for the layer above. Having multiple layers rather than one large monolithic layer provides users the flexibility to choose their layer of abstraction. Furthermore allows users to modify layers to their specific domain (as an example we have a Machine Learning domain specific layer). 
 
 ## Physical Hardware
+
+This is the lowest level of abstraction. This refers to the physical hardware and how it's connected.
+This includes the Specific CPUs we have (ARM, x86), FPGA boards (Alphadata 8v3, Sidewinder) and how they are connected to other devices (L2 Network, L1 Network, PCIe, AXI).
+
+Below is an example of two different physical hardware setups we have within Galapagos:
+
+[[https://github.com/UofT-HPRC/galapagos/blob/master/doc/datacenter.png|alt=datacenter]]
+
+
+This highlights that that we can put our layers of abstraction on different Physical Hardware.
+
