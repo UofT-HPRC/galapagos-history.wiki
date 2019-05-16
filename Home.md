@@ -1,4 +1,4 @@
-### Welcome to the Galapagos Wiki!
+# Welcome to the Galapagos Wiki!
 
 Galapagos is a heterogeneous hardware stack for deploying multi-FPGA and CPU libraries.
 This stack at the lowest level abstracts away these devices to appear as streaming devices, and at higher levels create clusters and communication layers for these heterogeneous devices to communicate. 
