@@ -32,3 +32,5 @@ The Galapagos streaming protocol is the AXI stream protocol.
 Once a device is abstracted into a streaming engine we can map any streaming kernel to any of these devices (introducing functional portability).
 
 [[https://github.com/UofT-HPRC/galapagos/blob/master/doc/hypervisor_stream.png|alt=hypervisor_stream]]
+
+[More details on the FPGA Hypervisor can be found here.](https://github.com/UofT-HPRC/galapagos/wiki/FPGA-Hypervisor)
