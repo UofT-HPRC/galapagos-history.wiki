@@ -29,7 +29,8 @@ This highlights that that we can put our layers of abstraction on different Phys
 
 This layer of abstraction refers to abstracting all devices (different types of FPGAs and CPUs) to a streaming engine. 
 The Galapagos streaming protocol is the AXI stream protocol.
-Once a device is abstracted into a streaming engine we can map any streaming kernel to any of these devices (introducing functional portability).
+Once a device is abstracted into a streaming engine we can map any streaming kernel to any of these devices (introducing functional portability). 
+This is illustrated in the figure below:
 
 [[https://github.com/UofT-HPRC/galapagos/blob/master/doc/hypervisor_stream.png|alt=hypervisor_stream]]
 
