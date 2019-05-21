@@ -35,3 +35,9 @@ This is illustrated in the figure below:
 [[https://github.com/UofT-HPRC/galapagos/blob/master/doc/hypervisor_stream.png|alt=hypervisor_stream]]
 
 [More details on the FPGA Hypervisor can be found here.](https://github.com/UofT-HPRC/galapagos/wiki/FPGA-Hypervisor)
+
+
+
+## Middleware
+
+[More details on the Middleware can be found here.](https://github.com/UofT-HPRC/galapagos/wiki/Middleware)
