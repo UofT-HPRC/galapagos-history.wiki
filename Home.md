@@ -40,4 +40,11 @@ This is illustrated in the figure below:
 
 ## Middleware
 
+The middleware is responsible for taking a collection of AXI-stream kernels and distributing it across different devices using a mapping directive from the user.
+Kernels can communicate to any other kernel within the cluster, both on-chip (on same node) and off-chip (on different nodes. 
+The middleware provides the address translation to convert AXI-stream packets into network packets if the kernel destination is off-chip.
+Below is an example of three kernels logically all connected but partitioned across two FPGAs.
+
+[[https://github.com/UofT-HPRC/galapagos/blob/master/doc/middleware.png|alt=middleware]]
+
 [More details on the Middleware can be found here.](https://github.com/UofT-HPRC/galapagos/wiki/Middleware)
