@@ -8,7 +8,8 @@ The interfaces provided are:
 * AXI-lite for control interface from a master in either PCIe or ARM (depends if ARM is available on board)
 
 The figure below is a representation of an FPGA Hypervisor:
-[[https://github.com/UofT-HPRC/galapagos/blob/master/doc/hypervisor.png|alt=hypervisor]]
+
+[[https://github.com/UofT-HPRC/galapagos/blob/master/fig/hypervisor.png|alt=hypervisor]]
 
 # Hypervisor File Descriptions
 
