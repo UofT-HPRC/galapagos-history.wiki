@@ -21,7 +21,7 @@ This process is illustrated in the following figure:
 3. Now the packet is ready to be read by the router. The router has a local table (an example can be seen below), that is indexed by the TDEST of the packet. The table's contents are the network addresses of the network locations of the kernels. For example if kernel 2 is on the second FPGA then the network address will have the second FPGAs network address. The router can read this table and either route the packet to the local kernels (if the network addresses match) or route the packet to the network through the bridges. 
 The routing table for the router is made automatically at compile time with the Galapagos Middleware.
 
-
+[[https://github.com/UofT-HPRC/galapagos/blob/master/fig/middleware_routing_table.png|alt=middleware_routing_table]]
 
 
 
